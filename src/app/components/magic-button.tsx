@@ -14,7 +14,7 @@ export default function MagicButton(props: ButtonProps) {
 
   return (
     <Button {...props} onClick={() => setCount(count + 1)}>
-      Magic button
+      Magic button test
     </Button>
   );
 }
